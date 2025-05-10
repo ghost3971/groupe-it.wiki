@@ -1,4 +1,3 @@
-TAF : 
 1-Mettre à jour les images de la bannière.
 
 2-Appliquer une charte graphique dont la couleur principale est le rouge.
